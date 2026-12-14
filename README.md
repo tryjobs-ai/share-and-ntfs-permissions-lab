@@ -1,4 +1,4 @@
-# Lab 40 — Troubleshoot share and NTFS permissions
+# Share and NTFS Permissions Lab
 
 A user gets "Access is denied" on a file share, even though IT says they have Full Control. This is one of the most common file-server tickets, and the fix depends on knowing that Windows checks two separate permission lists.
 
